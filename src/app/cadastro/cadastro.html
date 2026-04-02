@@ -1,0 +1,15 @@
+<h2>Cadastro</h2>
+
+<p>Nome: {{cliente.nome}}</p>
+<p>Email: {{cliente.email}}</p>
+
+<input type="text" placeholder="Telefone" #telefone>
+<br><br>
+<input type="text" placeholder="Documento" #documento>
+<br><br>
+<input type="text" placeholder="Endereço" #endereco>
+<br><br>
+
+<button (click)="salvar(telefone.value, documento.value, endereco.value)">
+  Finalizar Cadastro
+</button>
